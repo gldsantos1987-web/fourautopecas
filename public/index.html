@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Four Autopeças — Peças e serviços automotivos</title>
+  <meta name="description" content="Four Autopeças — Peças e serviços automotivos. Encontre peças, acessórios e serviços com qualidade.">
+  <!-- Canonical atualizado para a versão escolhida com www (apontando para a raiz) -->
+  <link rel="canonical" href="https://www.fourautopecas.com.br/">
+  <link rel="stylesheet" href="/css/header.css">
+  <!-- Tailwind CDN para protótipo (substituir por build para produção) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Customizando a paleta via Tailwind Play CDN
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: '#E10600'
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="bg-white text-gray-900 leading-relaxed font-sans">
+
+  <!-- Header será injetado aqui -->
+  <div id="site-header"></div>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Banner principal -->
+    <section class="mt-6">
+  <div id="banner-carousel" class="relative overflow-hidden rounded-lg" aria-roledescription="carousel">
+    <!-- Slides wrapper -->
+    <div class="carousel-slides relative w-full" role="list">
+
+      <!-- Slide 1 -->
+      <div class="carousel-slide w-full h-64 md:h-96 lg:h-[520px] relative overflow-hidden" role="listitem" data-index="0">
+        <picture>
+          <source type="image/webp" srcset="/images/banner-1-1024.webp 1024w, /images/banner-1-1920.webp 1920w" sizes="100vw">
+          <img src="/images/banner-1-1024.jpg" alt="Oficina Four Autopeças" class="w-full h-full object-cover" loading="lazy">
+        </picture>
+        <div class="absolute inset-0 bg-gradient-to-r from-black/40 to-transparent flex items-center px-6">
+          <div class="max-w-2xl">
+            <h1 class="text-3xl md:text-5xl font-bold text-white">Peças e serviços para o seu veículo</h1>
+            <p class="mt-4 text-white/90">Qualidade, rapidez e o melhor atendimento para você voltar à estrada.</p>
+            <div class="mt-6">
+              <a href="#" data-wh-text="Olá, quero fazer um pedido sobre o banner 1" class="inline-block px-6 py-3 rounded-md btn-primary btn-whatsapp">Peça pelo WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-slide w-full h-64 md:h-96 lg:h-[520px] relative overflow-hidden hidden" role="listitem" data-index="1">
+        <picture>
+          <source type="image/webp" srcset="/images/banner-2-1024.webp 1024w, /images/banner-2-1920.webp 1920w" sizes="100vw">
+          <img src="/images/banner-2-1024.jpg" alt="Peças de qualidade" class="w-full h-full object-cover" loading="lazy">
+        </picture>
+        <div class="absolute inset-0 bg-gradient-to-r from-black/40 to-transparent flex items-center px-6">
+          <div class="max-w-2xl">
+            <h2 class="text-3xl md:text-5xl font-bold text-white">Peças originais para seu carro</h2>
+            <p class="mt-4 text-white/90">Atendimento especializado e peças com garantia.</p>
+            <div class="mt-6">
+              <a href="#" data-wh-text="Olá, quero fazer um pedido sobre o banner 2" class="inline-block px-6 py-3 rounded-md btn-primary btn-whatsapp">Peça pelo WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-slide w-full h-64 md:h-96 lg:h-[520px] relative overflow-hidden hidden" role="listitem" data-index="2">
+        <picture>
+          <source type="image/webp" srcset="/images/banner-3-1024.webp 1024w, /images/banner-3-1920.webp 1920w" sizes="100vw">
+          <img src="/images/banner-3-1024.jpg" alt="Serviços de manutenção" class="w-full h-full object-cover" loading="lazy">
+        </picture>
+        <div class="absolute inset-0 bg-gradient-to-r from-black/40 to-transparent flex items-center px-6">
+          <div class="max-w-2xl">
+            <h2 class="text-3xl md:text-5xl font-bold text-white">Serviços rápidos e confiáveis</h2>
+            <p class="mt-4 text-white/90">Agende sua manutenção com quem entende.</p>
+            <div class="mt-6">
+              <a href="#" data-wh-text="Olá, quero fazer um pedido sobre o banner 3" class="inline-block px-6 py-3 rounded-md btn-primary btn-whatsapp">Peça pelo WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-prev absolute left-4 top-1/2 transform -translate-y-1/2 bg-black/40 text-white rounded-full w-10 h-10 flex items-center justify-center z-20" aria-label="Anterior" type="button">&larr;</button>
+    <button class="carousel-next absolute right-4 top-1/2 transform -translate-y-1/2 bg-black/40 text-white rounded-full w-10 h-10 flex items-center justify-center z-20" aria-label="Próximo" type="button">&rarr;</button>
+
+    <!-- Indicators -->
+    <div class="carousel-indicators absolute bottom-4 left-1/2 transform -translate-x-1/2 flex gap-2 z-20" role="tablist" aria-label="Indicadores do carrossel">
+      <button class="indicator w-3 h-3 rounded-full bg-white/60" aria-label="Slide 1" role="tab" aria-selected="true" tabindex="0"></button>
+      <button class="indicator w-3 h-3 rounded-full bg-white/40" aria-label="Slide 2" role="tab" aria-selected="false" tabindex="-1"></button>
+      <button class="indicator w-3 h-3 rounded-full bg-white/40" aria-label="Slide 3" role="tab" aria-selected="false" tabindex="-1"></button>
+    </div>
+  </div>
+</section>
+
+    <!-- Destaque de produtos (3 a 5) -->
+    <section class="mt-10">
+      <h2 class="text-2xl font-semibold text-gray-800">Produtos em destaque</h2>
+      <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Exemplos de produto; substitua imagens/nomes -->
+        <article class="product-card bg-white p-4 rounded-lg fade-in">
+          <img src="/images/product-1.png" alt="Filtro de óleo" class="w-full h-40 object-cover rounded" loading="lazy">
+          <h3 class="mt-3 font-semibold">Água Desmineralizada <br>EVOQUE</br></h3>
+          <div class="mt-3">
+            <button class="mt-2 px-4 py-2 rounded btn-primary btn-whatsapp" data-product="Filtro de óleo">Pedir pelo WhatsApp</button>
+          </div>
+        </article>
+
+        <article class="product-card bg-white p-4 rounded-lg fade-in">
+          <img src="/images/product-2.png" alt="Pastilha de freio" class="w-full h-40 object-cover rounded" loading="lazy">
+          <h3 class="mt-3 font-semibold">Oléo Motor 20w50 <br>RADNAQ</br></h3>
+          <div class="mt-3">
+            <button class="mt-2 px-4 py-2 rounded btn-primary btn-whatsapp" data-product="Pastilha de freio">Pedir pelo WhatsApp</button>
+          </div>
+        </article>
+
+        <article class="product-card bg-white p-4 rounded-lg fade-in">
+          <img src="/images/product-3.png" alt="Bateria" class="w-full h-40 object-cover rounded" loading="lazy">
+          <h3 class="mt-3 font-semibold">Aditivo Radiador 5L<br>Evoque</br></h3>
+          <div class="mt-3">
+            <button class="mt-2 px-4 py-2 rounded btn-primary btn-whatsapp" data-product="Aditivo Radiador 5L">Pedir pelo WhatsApp</button>
+          </div>
+        </article>
+
+        <article class="product-card bg-white p-4 rounded-lg fade-in">
+          <img src="/images/product-4.jpg" alt="Óleo lubrificante" class="w-full h-40 object-cover rounded" loading="lazy">
+          <h3 class="mt-3 font-semibold">Óleo lubrificante</h3>
+          <div class="mt-3">
+            <button class="mt-2 px-4 py-2 rounded btn-primary btn-whatsapp" data-product="Óleo lubrificante">Pedir pelo WhatsApp</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sobre a empresa -->
+    <section class="mt-14 grid md:grid-cols-2 gap-8 items-center">
+      <div class="fade-in">
+        <h2 class="text-2xl font-semibold text-gray-800">Sobre a Four Autopeças</h2>
+        <p class="mt-3 text-gray-700">Na Four Autopeças, trabalhamos para oferecer as melhores soluções em peças automotivas, com produtos de alta qualidade e um atendimento que entende as suas necessidades. Seja para manutenção, reparos ou performance, temos tudo que seu carro precisa para rodar com segurança e eficiência.</p>
+      </div>
+      <div class="fade-in">
+        <source type="image/webp" srcset="/images/about-640x480-padded.webp 640w, /images/about-1024x480-padded.webp 1024w, /images/about-1280x480-padded.webp 1280w, /images/about-1920x480-padded.webp 1920w" sizes="(min-width:1024px) 1024px, 100vw"> <source type="image/jpeg" srcset="/images/about-640x480-padded.jpg 640w, /images/about-1024x480-padded.jpg 1024w, /images/about-1280x480-padded.jpg 1280w, /images/about-1920x480-padded.jpg 1920w" sizes="(min-width:1024px) 1024px, 100vw"> <img src="/images/about-1024x480-padded.jpg" alt="Nossa oficina" class="w-full h-96 object-cover rounded" loading="lazy"> </picture>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="mt-14">
+      <h2 class="text-2xl font-semibold">Depoimentos</h2>
+      <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <blockquote class="bg-gray-100 p-4 rounded fade-in">
+          <p class="text-gray-700">"Atendimento excelente e entrega rápida. Recomendo!"</p>
+          <footer class="mt-3 text-sm text-gray-600">— Cliente satisfeito</footer>
+        </blockquote>
+
+        <blockquote class="bg-gray-100 p-4 rounded fade-in">
+          <p class="text-gray-700">"Peças originais e preços justos."</p>
+          <footer class="mt-3 text-sm text-gray-600">— João</footer>
+        </blockquote>
+
+        <blockquote class="bg-gray-100 p-4 rounded fade-in">
+          <p class="text-gray-700">"Instalação feita com cuidado e profissionalismo."</p>
+          <footer class="mt-3 text-sm text-gray-600">— Maria</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="mt-14 mb-14 grid md:grid-cols-2 gap-6">
+      <div class="fade-in">
+        <h2 class="text-2xl font-semibold">Fale conosco</h2>
+        <form action="#" class="mt-4 space-y-3">
+          <div>
+            <label class="block text-sm text-gray-700">Nome</label>
+            <input type="text" name="nome" class="w-full border rounded px-3 py-2" placeholder="Seu nome">
+          </div>
+          <div>
+            <label class="block text-sm text-gray-700">E-mail</label>
+            <input type="email" name="email" class="w-full border rounded px-3 py-2" placeholder="seu@email.com">
+          </div>
+          <div>
+            <label class="block text-sm text-gray-700">Mensagem</label>
+            <textarea name="mensagem" rows="4" class="w-full border rounded px-3 py-2" placeholder="Escreva sua mensagem"></textarea>
+          </div>
+          <div>
+            <button type="submit" class="px-4 py-2 rounded btn-primary">Enviar</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="fade-in">
+        <h3 class="text-lg font-semibold">Nossa localização</h3>
+        <!-- Substitua o src do iframe pelo embed correto do Google Maps -->
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3652.364627466053!2d-46.3918853!3d-23.7343734!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce12d21ab2249d%3A0x45d9e0f3899be327!2sEstr.%20Guilherme%20Pinto%20Monteiro%2C%201092%20-%20Recanto%20Alpino%2C%20Rio%20Grande%20da%20Serra%20-%20SP%2C%2009450-000!5e0!3m2!1spt-BR!2sbr!4v1761751810238!5m2!1spt-BR!2sbr" class="w-full h-64 border-0 rounded mt-3" loading="lazy" referrerpolicy="no-referrer-when-downgrade" aria-label="Mapa da Four Autopeças"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer será injetado aqui -->
+  <div id="site-footer"></div>
+
+  <!-- Botão WhatsApp flutuante (fixo no canto inferior direito) -->
+  <a id="whatsapp-float-btn" class="whatsapp-float" href="https://wa.me/5511956951213" aria-label="Abrir conversa no WhatsApp" target="_blank" rel="noopener noreferrer">
+  <img src="/images/whatsapp.svg" alt="WhatsApp" width="26" height="26" />
+</a>
+
+  <!-- Placeholder para analytics (insira seu script real aqui) -->
+  <!-- <script src="SEU_ANALYTICS.js"></script> -->
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!-- public/partials/header.html -->
+<header class="w-full bg-black text-white fixed top-0 left-0 z-50">
+  <style>
+    /* Variáveis rápidas */
+    :root { --gold: #D4AF37; --accent: #E10600; --whatsapp: #25D366; }
+
+    /* Container e alinhamentos */
+    .brand-wrap { display: flex; align-items: center; gap: 1rem; }
+
+    nav { margin-left: 1rem; }
+
+    .nav-list { display: none; }
+    .nav-link {
+      color: #ffffff;
+      text-decoration: none;
+      padding: .25rem .5rem;
+      font-weight: 700;
+      transition: color .18s ease, transform .14s ease;
+      display: inline-block;
+    }
+    .nav-link:hover { color: var(--accent); transform: translateY(-1px); }
+
+    nav .nav-list > li > a.nav-link[aria-current="page"],
+    nav .nav-list > li > a.nav-link.active {
+      color: var(--gold) !important;
+      font-weight: 800 !important;
+      text-shadow: 0 0 6px rgba(212,175,55,0.08) !important;
+    }
+
+    @media(min-width:768px){
+      .nav-list { display: flex; gap: 2rem; align-items: center; }
+    }
+
+   
+  </style>
+
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center h-[90px]">
+      <a href="/index.html" class="brand-wrap" aria-label="Four Autopeças - Página inicial">
+        <img src="/images/logo.png" alt="Four Autopeças" class="h-[260px] w-[260px] object-contain block" loading="lazy" width="120" height="120">
+      </a>
+
+      <nav aria-label="Navegação principal" style="margin-left:20.5rem;">
+        <ul class="nav-list">
+          <li><a href="/index.html" class="nav-link">Home</a></li>
+          <li><a href="/products.html" class="nav-link">Produtos</a></li>
+          <li><a href="/services.html" class="nav-link">Serviços</a></li>
+          <li><a href="/index.html#contato" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="flex-1"></div>
+    </div>
+  </div>
+
+  <div id="mobile-menu" class="md:hidden hidden bg-black">
+    <ul class="flex flex-col p-4 gap-2">
+      <li><a href="/index.html" class="text-white hover:text-[#E10600]">Home</a></li>
+      <li><a href="/products.html" class="text-white hover:text-[#E10600]">Produtos</a></li>
+      <li><a href="/services.html" class="text-white hover:text-[#E10600]">Serviços</a></li>
+      <li><a href="/index.html#contato" class="text-white hover:text-[#E10600]">Contato</a></li>
+    </ul>
+  </div>
+
+  <!-- botão como LINK (abre WhatsApp sem depender de JS) - mantive a posição e apenas troquei o conteúdo para SVG inline -->
+  <!-- botão flutuante usando imagem SVG -->
+
+</header>
+
+<div style="height:90px;"></div>

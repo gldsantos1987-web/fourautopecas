@@ -1,0 +1,3 @@
+iniciar server
+
+npm start

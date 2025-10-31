@@ -1,0 +1,207 @@
+/* public/css/styles.css
+   Estilos adicionais e pequenas customizações.
+   Usamos Tailwind via CDN para utilitários; aqui colocamos ajustes extras.
+*/
+
+/* Sombra leve nos cards de produto */
+.product-card {
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+/* Botão primário vermelho */
+.btn-primary {
+  background-color: #E10600;
+  color: #ffffff;
+}
+.btn-primary:hover {
+  background-color: #000000;
+}
+
+/* Fade-in default (applied by JS when elements enter viewport) */
+.fade-in {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 600ms ease, transform 600ms ease;
+}
+.fade-in.show {
+  opacity: 1;
+  transform: none;
+}
+
+#whatsapp-float-btn img,
+#whatsapp-float-btn svg {
+  display: block !important;
+  width: 200px !important;       /* tamanho do ícone dentro do botão */
+  height: 200px !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  background: transparent !important; /* evita fundo indesejado vindo do SVG na renderização */
+  pointer-events: none !important;
+}
+
+/* ===== WhatsApp float - correção definitiva ===== */
+.whatsapp-float {
+  position: fixed !important;
+  right: 1rem !important;
+  bottom: 1rem !important;
+  z-index: 100005 !important;   /* botão acima da onda */
+  width: 64px !important;
+  height: 64px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 9999px !important;
+  background: transparent !important; /* garantir que o próprio botão não pinte com cor */
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2) !important;
+  cursor: pointer !important;
+  user-select: none !important;
+  -webkit-tap-highlight-color: transparent !important;
+  transition: transform .12s ease !important;
+  animation: heartbeat 1.8s infinite !important;
+  overflow: visible !important;
+}
+
+/* Remove qualquer pseudo-elemento antes que possa pintar um círculo indesejado */
+.whatsapp-float::before {
+  content: none !important;
+  display: none !important;
+}
+
+
+/* ===== Heartbeat (batida de coração) ===== */
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  10% { transform: scale(1.08); }
+  30% { transform: scale(0.98); }
+  50% { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+/* ===== Shockwave (onda de choque) =====
+   Usamos ::after para criar uma onda que se expande por trás do botão.
+   A animação é suave e repetitiva. */
+.whatsapp-float::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 140%;
+  height: 140%;
+  transform: translate(-50%, -50%) scale(0.6);
+  border-radius: 50%;
+  background: radial-gradient(circle,
+    rgba(37,211,102,0.22) 0%,
+    rgba(37,211,102,0.10) 40%,
+    rgba(37,211,102,0) 70%);
+  z-index: 100004 !important; /* abaixo do botão, acima do resto */
+  pointer-events: none;
+  opacity: 0;
+  filter: blur(6px);
+  animation: shockwave 2.4s infinite;
+}
+
+/* Ajuste da onda para telas maiores (para ficar mais ampla que o botão) */
+@media (min-width: 768px) {
+  .whatsapp-float::after { width: 140%; height: 140%; }
+}
+
+@keyframes shockwave {
+  0% {
+    transform: translate(-50%, -50%) scale(0.6);
+    opacity: 0.9;
+  }
+  40% {
+    transform: translate(-50%, -50%) scale(1.6);
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(2.6);
+    opacity: 0;
+  }
+}
+
+/* Suporte para usuários que preferem menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-float { animation: none !important; }
+  .whatsapp-float::after { animation: none !important; }
+}
+
+/* ===== footer social icons (external SVGs) ===== */
+.footer-social { /* garante alinhamento consistente */ }
+.footer-social a { overflow: visible; display: inline-flex; align-items: center; justify-content: center; background: transparent !important; }
+.footer-social .social-icon {
+  width: 50px !important;   /* tamanho do ícone */
+  height: 50px !important;
+  display: block !important;
+  object-fit: contain !important;
+  background: transparent !important;
+  transition: transform .14s ease, opacity .14s ease, filter .14s ease;
+  will-change: transform, opacity;
+}
+
+/* Hover: não pintar fundo, apenas transformar o ícone */
+.footer-social .social-link:hover { background-color: transparent !important; }
+.footer-social .social-link:hover .social-icon {
+  transform: scale(1.08);
+  opacity: 0.95;
+  /* opcional: leve mudança de cor via filter, comente/descomente conforme gosto */
+  /* filter: hue-rotate(-10deg) saturate(1.1) brightness(1.05); */
+}
+
+.footer-social .social-link {
+  color: #ffffff; /* cor padrão do ícone */
+}
+.footer-social .social-link:hover {
+  color: #E10600; /* cor desejada no hover (ex.: vermelho da marca) */
+  background-color: transparent !important; /* garante que não apareça o círculo */
+}
+
+/* Carousel minimal styles (complementa Tailwind utilities) */
+
+.carousel-slides { position: relative; }
+.carousel-slide { transition: opacity .5s ease, transform .45s ease; }
+.carousel-slide.hidden { display: none; opacity: 0; transform: scale(.995); }
+.carousel-slide.active { display: block; opacity: 1; transform: none; }
+
+/* Controls look */
+.carousel-prev, .carousel-next {
+  backdrop-filter: blur(4px);
+  background: rgba(0,0,0,0.35);
+  transition: transform .12s ease;
+}
+.carousel-prev:hover, .carousel-next:hover { transform: translateY(-50%) scale(1.03); }
+
+/* Indicators */
+.carousel-indicators .indicator {
+  transition: transform .18s ease, background-color .18s ease;
+  border: 0;
+}
+.carousel-indicators .indicator.active {
+  transform: scale(1.25);
+  background-color: #fff;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.18);
+}
+
+/* Focus outlines for accessibility */
+.carousel-prev:focus, .carousel-next:focus, .carousel-indicators .indicator:focus {
+  outline: 3px solid rgba(255,255,255,0.18);
+  outline-offset: 2px;
+}
+
+/* Small screens: controls smaller */
+@media (max-width: 640px) {
+  .carousel-prev, .carousel-next { width: 36px; height: 36px; }
+}
+
+/* Ensure gradient overlay sits above image but below controls/indicators */
+#banner-carousel .absolute.inset-0 { z-index: 10; }
+#banner-carousel .carousel-slide img { display: block; }
+
+/* Optional: smooth fade for img replacement when lazy-loading */
+.carousel-slide img[loading="lazy"] { will-change: opacity; }

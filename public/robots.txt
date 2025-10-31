@@ -1,0 +1,7 @@
+# robots.txt
+# Permitir todos os robôs. Atualize se quiser bloquear áreas.
+User-agent: *
+Allow: /
+
+# Sitemap (apontando para a versão com www)
+Sitemap: https://www.fourautopecas.com.br/sitemap.xml

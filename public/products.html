@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Produtos — Four Autopeças</title>
+  <meta name="description" content="Catálogo de produtos da Four Autopeças. Encontre peças automotivas por categoria.">
+  <!-- Canonical atualizado -->
+  <link rel="canonical" href="https://www.fourautopecas.com.br/products.html">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { brand: '#E10600' } } } }
+  </script>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="bg-white text-gray-900">
+
+  <!-- Header parcial -->
+  <div id="site-header"></div>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <h1 class="text-3xl font-semibold">Produtos</h1>
+    <p class="text-gray-600 mt-2">Encontre peças por categoria.</p>
+
+    <!-- Filtros simples -->
+    <div class="mt-6 flex gap-3 items-center">
+      <button data-filter="all" class="text-sm text-gray-700">Todos</button>
+      <button data-filter="eletricos" class="text-sm text-gray-700">Elétricos</button>
+      <button data-filter="lubrificantes" class="text-sm text-gray-700">Lubrificantes</button>
+      <button data-filter="acessorios" class="text-sm text-gray-700">Acessórios</button>
+    </div>
+
+    <!-- Grid de produtos -->
+    <section class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Exemplo de produto -->
+      <!-- Cada card tem data-category para filtragem -->
+      <article class="product-card bg-white p-4 rounded-lg fade-in" data-category="eletricos">
+        <img src="/images/product-1.jpg" alt="Alternador" class="w-full h-44 object-cover rounded" loading="lazy">
+        <h3 class="mt-3 font-semibold">Alternador</h3>
+        <p class="mt-2 text-sm text-gray-600">Alternador para diversos modelos.</p>
+        <div class="mt-3">
+          <button class="px-4 py-2 rounded btn-primary btn-whatsapp" data-product="Alternador">Pedir pelo WhatsApp</button>
+        </div>
+      </article>
+
+      <article class="product-card bg-white p-4 rounded-lg fade-in" data-category="eletricos">
+        <img src="/images/product-2.jpg" alt="Bateria" class="w-full h-44 object-cover rounded" loading="lazy">
+        <h3 class="mt-3 font-semibold">Bateria 12V</h3>
+        <p class="mt-2 text-sm text-gray-600">Bateria com garantia e entrega rápida.</p>
+        <div class="mt-3">
+          <button class="px-4 py-2 rounded btn-primary btn-whatsapp" data-product="Bateria 12V">Pedir pelo WhatsApp</button>
+        </div>
+      </article>
+
+      <article class="product-card bg-white p-4 rounded-lg fade-in" data-category="lubrificantes">
+        <img src="/images/product-3.jpg" alt="Óleo 5W-30" class="w-full h-44 object-cover rounded" loading="lazy">
+        <h3 class="mt-3 font-semibold">Óleo 5W-30</h3>
+        <p class="mt-2 text-sm text-gray-600">Óleo sintético de alta performance.</p>
+        <div class="mt-3">
+          <button class="px-4 py-2 rounded btn-primary btn-whatsapp" data-product="Óleo 5W-30">Pedir pelo WhatsApp</button>
+        </div>
+      </article>
+
+      <!-- Repita até 10-15 produtos conforme necessário -->
+      <article class="product-card bg-white p-4 rounded-lg fade-in" data-category="acessorios">
+        <img src="/images/product-4.jpg" alt="Tapete automotivo" class="w-full h-44 object-cover rounded" loading="lazy">
+        <h3 class="mt-3 font-semibold">Tapete automotivo</h3>
+        <p class="mt-2 text-sm text-gray-600">Tapetes sob medida para seu carro.</p>
+        <div class="mt-3">
+          <button class="px-4 py-2 rounded btn-primary btn-whatsapp" data-product="Tapete automotivo">Pedir pelo WhatsApp</button>
+        </div>
+      </article>
+
+      <!-- Adicione mais cards conforme necessário -->
+    </section>
+  </main>
+
+  <!-- Footer parcial -->
+  <div id="site-footer"></div>
+
+  <!-- WhatsApp float -->
+  <button id="whatsapp-float-btn" class="whatsapp-float" aria-label="Abrir WhatsApp">
+    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="white"><path d="M20.5 3.5A11 11 0 0012 .5a11 11 0 00-8.01 18.21L2 22l3.33-.99A11 11 0 0020.5 3.5zM12 20.5a8.34 8.34 0 01-4.13-1.05l-.3-.18-2 .59.6-2.04-.19-.32A8.34 8.34 0 1112 20.5z"/></svg>
+  </button>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
